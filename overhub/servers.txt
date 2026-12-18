@@ -1870,6 +1870,10 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.142.68:19999#cool%20%5Bblack%5D%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%231052%7C
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#cool%20%5Bblack%5D%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%231053%7C
 vmess://eyJhZGQiOiAiMTcyLjY0LjE1NS4yMDkiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAidjJyYXkxLmRvemFwcC54eXoiLCAiaWQiOiAiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2xNbnNaVU40LyIsICJwY3MiOiAiIiwgInBvcnQiOiAiODQ0MyIsICJwcyI6ICJAbnB2X3ZwbjExIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ2MnJheTEuZG96YXBwLnh5eiIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=#cool%20%5Bblack%5D%20%F0%9F%8C%90%20%7C%231054%7C
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad#@GozargahAzad|🇬🇧
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp+NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#@V2raySaman
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp+NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#@v2ray_phoenix
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp-NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#@OutlineReleasedKey
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0VHBRQUxxLUowQkFGY0pERUwyMzJhU2RrTzkxYlBOaw@82.152.132.211:8044#@Selinc
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0VHBRQUxxLUowQkFGY0pERUwyMzJhU2RrTzkxYlBOaw@dash.chiex.ir:1349#@Selinc
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1dktOdWRWLU44QVVDcnlrUGl5em5B@location15.cpanel-host16.ir:56137#@sora1co
@@ -2366,10 +2370,10 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#@V2raySaman
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#@meliproxyy
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#@proxy_online_net
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#@vmesskhodam
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#@vpnsal
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#Channel : @Daily_Configs
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#Telegram 👉🏼 @planB_net  • 05
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.68.134.94:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.100.216:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.101.204:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.101.204:19999#🇺🇸245857 | ⚡️Telegram = t.me/SOSkeyNET
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.101.204:19999#🇺🇸US-🚀@VPNine1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.244:19999#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.159.13.18:19999#🇸🇪03 | ⚡Telegram = t.me/ex_proxies
@@ -2866,10 +2870,10 @@ ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#@vpnsal
 ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY@15.204.246.111:5498#@ghand_sheken
 ss://YWVzLTI1Ni1nY206bHk3dWNzM3IzZWx0Yml0cw==@phone-tiklite.redonlinephone.ir:8443#@Tarkshodeh 🇸🇻
 ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#@ghand_sheken
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#AZARBAYJB1@
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#Channel id: @ConfigV2RayNG 🇺🇸
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443?#🇺🇸227415 | ⚡️Telegram = t.me%2v2ray_configs_pools
-ss://YWVzLTI1Ni1nY206cFgwdWhVM1pqVWNMV1lzMFZlejU1Qk8zSm9RclJsTA==@141.227.134.63:17000#@Tarkshodeh 🇨🇷
+vless://05caca6c-9e97-4c0f-8edf-7b88a6e572c5@85.17.145.65:12068?path=/&security=none&encryption=none&type=ws#@configprxy
+vless://05caca6c-9e97-4c0f-8edf-7b88a6e572c5@85.17.145.65:12068?path=/&security=none&encryption=none&type=ws#@hopev2ray💛
+vless://05d7a479-a099-40cf-aecf-41aa934767b0@93.152.215.176:8443?path=/api/v1/events&security=tls&encryption=none&insecure=0&host=nl5.hap-plus.ru&fp=chrome&type=ws&allowInsecure=0&sni=nl5.hap-plus.ru#@hopev2ray❣️
+vless://060f8355-652d-400f-953d-b7d41abdc9fc@168.113.128.68:20107?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=giantbarrel.net&fp=chrome&alpn=h2,http/1.1#@filembad
 vless://060f8355-652d-400f-953d-b7d41abdc9fc@168.113.128.68:20107?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=giantbarrel.net&fp=chrome&alpn=h2,http/1.1#🔵@chillguy_vpn
 vless://06285b43-b428-4512-9e49-715154406d4a@82.22.41.62:443?security=reality&encryption=none&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=usher.ttvnw.net&sid=db6c5ea1b87e1f59#@B2Hub
 vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#@mehrosaboran
@@ -3366,10 +3370,6 @@ vless://25e0282e-7bb8-4aeb-be15-b5b610f2235a@www.speedtest.net:443?path=/eyJqdW5
 vless://25f3beef-a4b6-40bc-aa74-17a0f89f683c@169.58.143.21:443?path=/&security=tls&encryption=none&insecure=0&host=telegram.us&type=ws&allowInsecure=0&sni=finite-node.rtxconfigz.com#@hopev2ray🤎
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@152.228.162.19:80?path=/vless/&security=none&encryption=none&type=ws#@hopev2ray💙
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@V2ray_confiig
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🌱
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🌳
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🍒
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🍪
 ss://47d7d5eb-55e6-4085-a155-bdf3fcc428f6@167.172.113.251:59483?security=none&type=grpc#@Hope_Net-join-us-on-Telegram
 ss://ffffa97f-516f-4df9-a951-deee216d7988@151.101.128.155:80?security=none&type=ws&host=vipfast_7.com#@Hope_Net-join-us-on-Telegram
 ss://0f38c3a9-e0c0-47ba-c619-0f16933f1d18@151.101.130.228:80?security=none&type=ws&host=foffmelo.com&path=%2Folem%2Fws%3Fed%3D1024#@Hope_Net-join-us-on-Telegram`
